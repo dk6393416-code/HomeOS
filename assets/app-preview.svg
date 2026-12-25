@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="760" viewBox="0 0 600 760" role="img" aria-label="HomeOS Android app preview (illustrative)">
+<title>HomeOS Android app preview (illustrative)</title>
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070D1A"/><stop offset="0.55" stop-color="#0C1B33"/>
+    <stop offset="1" stop-color="#12294D"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="0.55" stop-color="#2DD4BF"/>
+    <stop offset="1" stop-color="#818CF8"/>
+  </linearGradient>
+  <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#818CF8" stop-opacity="0.32"/>
+    <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.6" fill="#7DD3FC" fill-opacity="0.14"/>
+  </pattern>
+</defs>
+
+<rect width="600" height="760" rx="24" fill="url(#bg)"/>
+<rect width="600" height="760" rx="24" fill="url(#dots)"/>
+
+<circle cx="300" cy="120" r="240" fill="url(#glow1)"/>
+<rect x="62" y="36" width="476" height="688" rx="44" fill="#0B1526" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="3"/>
+<rect x="252" y="56" width="96" height="10" rx="5" fill="#334155"/>
+<text x="92" y="122" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#F8FAFC">Home<tspan fill="url(#accent)">OS</tspan></text>
+<text x="92" y="156" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="19" fill="#94A3B8">Bedroom Controller</text>
+<circle cx="428" cy="112" r="7" fill="#2DD4BF"/>
+<text x="444" y="119" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#5EEAD4">Online</text>
+<rect x="92" y="182" width="416" height="36" rx="18" fill="#22D3EE" fill-opacity="0.10"/>
+<text x="300" y="206" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" fill="#7DD3FC" text-anchor="middle">homeos.local &#183; v2.2 LTS</text>
+
+<rect x="92" y="238" width="416" height="60" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#94A3B8" stroke-opacity="0.25"/>
+<circle cx="128" cy="268" r="13" fill="#2DD4BF"/>
+<text x="156" y="276" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#E2E8F0">Ceiling Light</text>
+<rect x="408" y="254" width="76" height="28" rx="14" fill="#2DD4BF"/>
+<circle cx="462" cy="268" r="11" fill="#F8FAFC"/>
+<rect x="92" y="312" width="416" height="60" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#94A3B8" stroke-opacity="0.25"/>
+<circle cx="128" cy="342" r="13" fill="#2DD4BF"/>
+<text x="156" y="350" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#E2E8F0">Fan</text>
+<rect x="408" y="328" width="76" height="28" rx="14" fill="#2DD4BF"/>
+<circle cx="462" cy="342" r="11" fill="#F8FAFC"/>
+<rect x="92" y="386" width="416" height="60" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#94A3B8" stroke-opacity="0.25"/>
+<circle cx="128" cy="416" r="13" fill="#475569"/>
+<text x="156" y="424" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#E2E8F0">Night Lamp</text>
+<rect x="408" y="402" width="76" height="28" rx="14" fill="#334155"/>
+<circle cx="424" cy="416" r="11" fill="#F8FAFC"/>
+<rect x="92" y="460" width="416" height="60" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#94A3B8" stroke-opacity="0.25"/>
+<circle cx="128" cy="490" r="13" fill="#2DD4BF"/>
+<text x="156" y="498" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#E2E8F0">TV</text>
+<rect x="408" y="476" width="76" height="28" rx="14" fill="#2DD4BF"/>
+<circle cx="462" cy="490" r="11" fill="#F8FAFC"/>
+<rect x="92" y="534" width="416" height="60" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#94A3B8" stroke-opacity="0.25"/>
+<circle cx="128" cy="564" r="13" fill="#475569"/>
+<text x="156" y="572" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#E2E8F0">AC</text>
+<rect x="408" y="550" width="76" height="28" rx="14" fill="#334155"/>
+<circle cx="424" cy="564" r="11" fill="#F8FAFC"/>
+<rect x="92" y="608" width="416" height="60" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#94A3B8" stroke-opacity="0.25"/>
+<circle cx="128" cy="638" r="13" fill="#2DD4BF"/>
+<text x="156" y="646" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#E2E8F0">Study Light</text>
+<rect x="408" y="624" width="76" height="28" rx="14" fill="#2DD4BF"/>
+<circle cx="462" cy="638" r="11" fill="#F8FAFC"/>
+<text x="300" y="702" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" fill="#64748B" text-anchor="middle">Illustrative preview</text>
+
+</svg>

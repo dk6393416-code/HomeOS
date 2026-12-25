@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="550" viewBox="0 0 1220 550" role="img" aria-label="HomeOS architecture diagram">
+<title>HomeOS architecture diagram</title>
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070D1A"/><stop offset="0.55" stop-color="#0C1B33"/>
+    <stop offset="1" stop-color="#12294D"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="0.55" stop-color="#2DD4BF"/>
+    <stop offset="1" stop-color="#818CF8"/>
+  </linearGradient>
+  <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#818CF8" stop-opacity="0.32"/>
+    <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.6" fill="#7DD3FC" fill-opacity="0.14"/>
+  </pattern>
+</defs>
+
+<rect width="1220" height="550" rx="24" fill="url(#bg)"/>
+<rect width="1220" height="550" rx="24" fill="url(#dots)"/>
+
+<text x="600" y="66" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC" text-anchor="middle">How Home<tspan fill="url(#accent)">OS</tspan> Works</text>
+<text x="600" y="102" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" fill="#94A3B8" text-anchor="middle">Everything talks over your local Wi-Fi network &#8212; no cloud in the loop.</text>
+<rect x="48" y="170" width="250" height="210" rx="20" fill="#FFFFFF" fill-opacity="0.06" stroke="#818CF8" stroke-opacity="0.65" stroke-width="2"/><rect x="48" y="170" width="250" height="8" rx="4" fill="#818CF8"/><text x="173.0" y="214" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#F8FAFC" text-anchor="middle">Android App</text><text x="173.0" y="252" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">Kotlin + Jetpack</text><text x="173.0" y="282" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">Compose UI</text><text x="173.0" y="312" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">6 relay controls</text>
+<line x1="306" y1="275" x2="340" y2="275" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round"/><polyline points="330,264 352,275 330,286" fill="none" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="360" y="170" width="250" height="210" rx="20" fill="#FFFFFF" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="2"/><rect x="360" y="170" width="250" height="8" rx="4" fill="#22D3EE"/><text x="485.0" y="214" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#F8FAFC" text-anchor="middle">Local Network</text><text x="485.0" y="252" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">HTTP API</text><text x="485.0" y="282" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">UDP discovery</text><text x="485.0" y="312" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">mDNS: homeos.local</text>
+<line x1="618" y1="275" x2="652" y2="275" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round"/><polyline points="642,264 664,275 642,286" fill="none" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="672" y="170" width="250" height="210" rx="20" fill="#FFFFFF" fill-opacity="0.06" stroke="#2DD4BF" stroke-opacity="0.65" stroke-width="2"/><rect x="672" y="170" width="250" height="8" rx="4" fill="#2DD4BF"/><text x="797.0" y="214" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#F8FAFC" text-anchor="middle">ESP32 Controller</text><text x="797.0" y="252" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">Room Controller</text><text x="797.0" y="282" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">v2.2 LTS firmware</text><text x="797.0" y="312" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">Wi-Fi auto-reconnect</text>
+<line x1="930" y1="275" x2="964" y2="275" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round"/><polyline points="954,264 976,275 954,286" fill="none" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="984" y="140" width="188" height="270" rx="20" fill="#FFFFFF" fill-opacity="0.06" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="2"/><rect x="984" y="140" width="188" height="8" rx="4" fill="#F59E0B"/><text x="1078.0" y="184" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#F8FAFC" text-anchor="middle">Your Room</text><text x="1078.0" y="222" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">6 relays</text><text x="1078.0" y="252" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">6 wall switches</text><text x="1078.0" y="282" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">State memory</text><text x="1078.0" y="312" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" fill="#A5B4C8" text-anchor="middle">after power loss</text>
+<rect x="255" y="452" width="710" height="56" rx="28" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.5"/>
+<text x="600" y="488" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5EEAD4" text-anchor="middle">Local-first &#183; Fast &#183; Private &#183; Works even if the internet is down</text>
+
+</svg>
